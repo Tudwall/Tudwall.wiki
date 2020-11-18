@@ -1,6 +1,7 @@
 Adding this snippet in a "_border_utilities.scss" file, then imported in "bootstrap.scss" right after the "@import 'utilities.scss"
 
-`@each $breakpoint in map-keys($grid-breakpoints) {
+```scss
+@each $breakpoint in map-keys($grid-breakpoints) {
   @include media-breakpoint-up($breakpoint) {
     $infix: breakpoint-infix($breakpoint, $grid-breakpoints);
 
@@ -24,6 +25,7 @@ Adding this snippet in a "_border_utilities.scss" file, then imported in "bootst
       border-bottom: $border-width solid $border-color !important;
     }
   }
-}`
+}
+```
 
 I also modified the $border-color to black in "_variable_overrides.scss" to black, it was gray-300 for some reason
