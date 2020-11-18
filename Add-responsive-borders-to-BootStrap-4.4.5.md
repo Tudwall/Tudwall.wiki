@@ -1,3 +1,5 @@
+As explained in  [this post](https://github.com/twbs/bootstrap/issues/23892#issuecomment-378172751) by @spaceemotion
+
 Adding this snippet in a "_border_utilities.scss" file, then imported in "bootstrap.scss" right after the "@import 'utilities.scss"
 
 ```scss
