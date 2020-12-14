@@ -8,4 +8,4 @@ html {
 ```
 
 [Source](https://bits.theorem.co/css-pro-tips-responsive-font-sizes-and-when-to-use-which-units/)<br>
-[Lien utile](https://www.alsacreations.com/article/lire/563-gerer-la-taille-du-texte-avec-les-em.html)
+[Useful link](https://www.alsacreations.com/article/lire/563-gerer-la-taille-du-texte-avec-les-em.html)
