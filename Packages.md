@@ -2,3 +2,4 @@
 `mongoose` to use Mongo database styles.<br>
 `mongoose-unique-validator` to validate infos before saving them. Helps with having comprehensible MongoDB errors<br>
 `body-parser` to parse the json body.<br>
+`bcrypt` to hash passwords.<br>
